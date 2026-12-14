@@ -2,7 +2,7 @@
 
 An AI-powered consumer advocacy web application that translates confusing utility bills, medical invoices, bank notices, and rental agreements into plain, everyday language—while automatically flagging hidden fees, surcharges, and strict deadlines.
 
-🔗 **Live Demo:** [https://bill-explainer-44gq2lw6fgkeu6br8ryxrb.streamlit.app]
+🔗 **Live Demo:** https://bill-explainer-44gq2lw6fgkeu6br8ryxrb.streamlit.app
 
 ---
 
